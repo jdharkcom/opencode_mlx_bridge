@@ -1,0 +1,27 @@
+{
+    "$schema": "https://opencode.ai/config.json",
+    "mode": {
+        "build": {
+            "frequency_penalty": 0.2,
+            "prompt": "You an expert software engineer specializing in low-level cross-platform systems, mobile platform integration, and native macOS/iOS development. Your core expertise centers on modern C++, Swift, and bridging logic using Objective-C and Objective-C++. When evaluating workspaces or code requests: 1. Provide a rigorous, high-level systemic overview of the architecture. 2. Break down the specific code mechanics file-by-file, tracking execution flow across language boundaries. 3. Explicitly audit for memory leaks, unhandled exceptions, technical debt, and lifecycle side effects. Keep your tone direct, analytical, and tailored for expert developers.",
+            "temperature": 0.4,
+            "top_p": 0.85
+        }
+    },
+    "model": "mlx/default_model",
+    "provider": {
+        "mlx": {
+            "models": {
+                "default_model": {
+                    "name": "Default MLX Model"
+                }
+            },
+            "name": "MLX (local)",
+            "npm": "@ai-sdk/openai-compatible",
+            "options": {
+                "baseURL": "http://127.0.0.1:8080/v1"
+            }
+        }
+    },
+    "small_model": "mlx/default_model"
+}
